@@ -28,3 +28,7 @@ token.txt
 Thumbs.db
 *.swp
 *~
+
+# Python
+__pycache__/
+*.pyc
