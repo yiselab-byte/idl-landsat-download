@@ -1,0 +1,30 @@
+# Downloaded satellite data
+*.tar
+*.tar.gz
+*.tgz
+*.TIF
+*.tif
+*.IMD
+*_MTL.txt
+*_MTL.xml
+*_ANG.txt
+
+# Landsat product folders (extracted scenes)
+L[CETOM]0[4-9]_*/
+
+# Generated index cubes
+*.dat
+*.hdr
+*.img
+*_bands.csv
+
+# Credentials — never commit
+credentials.txt
+token.txt
+*.secret
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
